@@ -1,15 +1,18 @@
 // App.jsx
 import React from "react";
-import Profile from "./components/Profile";
+import StudentList from "./components/StudentList";
 
 const App = () => {
+  const students = [
+    { name: "Alice", marks: 65 },
+    { name: "Bob", marks: 45 },
+    { name: "Carol", marks: 78 },
+    { name: "David", marks: 50 },
+  ];
+
   return (
     <div>
-      {/* Using custom props */}
-      <Profile name="Alice Smith" age={28} city="London" />
-      
-      {/* Using default props */}
-      <Profile />
+      <StudentList students={students} />
     </div>
   );
 };
